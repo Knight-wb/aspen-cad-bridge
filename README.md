@@ -2,9 +2,9 @@
 
 Agent tool bridges and MCP servers connecting AI coding and reasoning agents to **Aspen Plus** (Windows COM / Persistent STA Daemon) and **AutoCAD** (ObjectARX .NET / Headless Console / Standalone Engine & Clean DXF).
 
-![aspen-cad-bridge Demo](docs/images/aspen_cad_bridge_demo.gif)
-
-> **Full 1080p @ 60fps Promo Film & Release Assets:** [GitHub Releases `v1.0.0`](https://github.com/Knight-wb/aspen-cad-bridge/releases/tag/v1.0.0) · [Download `aspen_cad_bridge_v1.0.0_promo_1080p60.mp4`](https://github.com/Knight-wb/aspen-cad-bridge/releases/download/v1.0.0/aspen_cad_bridge_v1.0.0_promo_1080p60.mp4)
+| Architecture & Live Benchmark Telemetry | Blueprint Rendering & CPSTUDIO Gateway |
+| :---: | :---: |
+| ![Architecture & Telemetry](docs/images/demo_01_architecture_terminal.gif) | ![Blueprints & CPSTUDIO](docs/images/demo_02_blueprints_cpstudio.gif) |
 
 ---
 
