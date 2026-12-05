@@ -1,0 +1,10 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <AcadSdkDir Condition="'$(AcadSdkDir)' == '' and '$(ACAD_SDK_DIR)' != '' and Exists('$(ACAD_SDK_DIR)\acdbmgd.dll')">$(ACAD_SDK_DIR)</AcadSdkDir>
+    <AcadSdkDir Condition="'$(AcadSdkDir)' == '' and Exists('C:\Program Files\Autodesk\AutoCAD 2025\acdbmgd.dll')">C:\Program Files\Autodesk\AutoCAD 2025</AcadSdkDir>
+    <AcadSdkDir Condition="'$(AcadSdkDir)' == '' and Exists('C:\Program Files\Autodesk\AutoCAD 2024\acdbmgd.dll')">C:\Program Files\Autodesk\AutoCAD 2024</AcadSdkDir>
+    <AcadSdkDir Condition="'$(AcadSdkDir)' == '' and Exists('C:\Program Files\Autodesk\AutoCAD 2022\acdbmgd.dll')">C:\Program Files\Autodesk\AutoCAD 2022</AcadSdkDir>
+    <AcadSdkDir Condition="'$(AcadSdkDir)' == '' and Exists('C:\Program Files\Autodesk\AutoCAD 2020\acdbmgd.dll')">C:\Program Files\Autodesk\AutoCAD 2020</AcadSdkDir>
+    <FrameworkPathOverride Condition="!Exists('C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5')">$(MSBuildToolsPath)</FrameworkPathOverride>
+  </PropertyGroup>
+</Project>

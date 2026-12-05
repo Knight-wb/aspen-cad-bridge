@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# .NET / AutoCAD
+bin/
+obj/
+.vs/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+
+# Node.js
+node_modules/
+
+# CAD / Aspen / CAE artifacts
+*.bak
+*.dwl
+*.dwl2
+*.dmp
+*.bkp
+*.apwz
+*.edr
+*.odb
+_testrun/
+_verify/
+.DS_Store
+Thumbs.db

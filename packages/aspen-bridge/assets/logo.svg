@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="colGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E88E5"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7043"/>
+      <stop offset="100%" stop-color="#E53935"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded badge with >10% safe margin -->
+  <rect x="26" y="26" width="204" height="204" rx="38" fill="#0F172A" stroke="#38BDF8" stroke-width="6"/>
+  <!-- Distillation Column Silhouette -->
+  <rect x="96" y="54" width="44" height="148" rx="22" fill="url(#colGrad)" stroke="#E0F2FE" stroke-width="4"/>
+  <!-- Tray lines -->
+  <line x1="100" y1="88" x2="136" y2="88" stroke="#E0F2FE" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="114" x2="136" y2="114" stroke="#E0F2FE" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="140" x2="136" y2="140" stroke="#E0F2FE" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="166" x2="136" y2="166" stroke="#E0F2FE" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Feed & Overhead/Bottom Process Streams -->
+  <path d="M50 128 L94 128" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="94,128 82,121 82,135" fill="#38BDF8"/>
+  <path d="M118 54 L118 40 L186 40 L186 72" fill="none" stroke="#4ADE80" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="186" cy="84" r="13" fill="#0F172A" stroke="#4ADE80" stroke-width="5"/>
+  <path d="M118 202 L118 214 L186 214 L186 184" fill="none" stroke="url(#accentGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="186" cy="172" r="13" fill="#0F172A" stroke="#FF7043" stroke-width="5"/>
+</svg>

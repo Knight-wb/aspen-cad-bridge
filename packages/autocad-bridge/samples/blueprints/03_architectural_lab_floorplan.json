@@ -1,0 +1,136 @@
+{
+  "sheet": {
+    "format": "A2",
+    "orientation": "landscape",
+    "scale": 100.0,
+    "domainStyle": "architectural",
+    "clearModelSpace": true,
+    "autoAuditAndFix": true,
+    "notesOrigin": [8500, 5200]
+  },
+  "titleBlock": {
+    "organization": "建筑与实验室工程设计研究院",
+    "projectName": "工程创新科研中心楼",
+    "drawingTitle": "精密分析测试实验室标准层平面施工图",
+    "subTitle": "一层平面布置与定位轴网图 (标高 ±0.000)",
+    "drawingNumber": "JS-2026-PM-01",
+    "material": "钢筋混凝土框架",
+    "scaleText": "1:100",
+    "weight": "",
+    "stageMark": "施工图",
+    "sheetInfo": "建施-01",
+    "dateText": "2026.11"
+  },
+  "technicalNotes": [
+    "本图尺寸单位除标高以米(m)计外，其余均以毫米(mm)计。",
+    "外墙及主承重墙采用 240mm 厚蒸压加气混凝土砌块，内隔墙采用 200mm 厚轻质隔声砌块。",
+    "精密天平室与气相色谱室地面做防静电环氧自流平及独立防微振地基处理。",
+    "门窗代号：M1-1621双扇门，M2-1021单扇实验门，C1-2118铝合金断桥中空窗。"
+  ],
+  "components": [
+    {
+      "type": "arch_axis_grid",
+      "id": "grid",
+      "origin": [8500, 11800],
+      "xSpans": [6600, 6600, 5400, 7200],
+      "ySpans": [7200, 3000, 7800],
+      "autoDimensions": true,
+      "topBubbles": true,
+      "rightBubbles": false
+    },
+    {
+      "type": "arch_wall_system",
+      "id": "walls",
+      "defaultThickness": 240,
+      "walls": [
+        { "id": "W_BOT", "startAnchor": "grid.1_A", "endAnchor": "grid.5_A", "thickness": 240 },
+        { "id": "W_TOP", "startAnchor": "grid.1_D", "endAnchor": "grid.5_D", "thickness": 240 },
+        { "id": "W_LEFT", "startAnchor": "grid.1_A", "endAnchor": "grid.1_D", "thickness": 240 },
+        { "id": "W_RIGHT", "startAnchor": "grid.5_A", "endAnchor": "grid.5_D", "thickness": 240 },
+        { "id": "W_CORR_B", "startAnchor": "grid.1_B", "endAnchor": "grid.5_B", "thickness": 200 },
+        { "id": "W_CORR_C", "startAnchor": "grid.1_C", "endAnchor": "grid.5_C", "thickness": 200 },
+        { "id": "W_V2_LOW", "startAnchor": "grid.2_A", "endAnchor": "grid.2_B", "thickness": 200 },
+        { "id": "W_V3_LOW", "startAnchor": "grid.3_A", "endAnchor": "grid.3_B", "thickness": 200 },
+        { "id": "W_V4_LOW", "startAnchor": "grid.4_A", "endAnchor": "grid.4_B", "thickness": 200 },
+        { "id": "W_V2_HIGH", "startAnchor": "grid.2_C", "endAnchor": "grid.2_D", "thickness": 200 },
+        { "id": "W_V4_HIGH", "startAnchor": "grid.4_C", "endAnchor": "grid.4_D", "thickness": 200 }
+      ],
+      "doors": [
+        { "wallId": "W_BOT", "offset": 15900, "width": 1600, "doubleLeaf": true, "swingNormalSign": 1 },
+        { "wallId": "W_CORR_B", "offset": 3300, "width": 1000, "doubleLeaf": false, "swingNormalSign": 1, "hingeSide": "start" },
+        { "wallId": "W_CORR_B", "offset": 9900, "width": 1000, "doubleLeaf": false, "swingNormalSign": 1, "hingeSide": "start" },
+        { "wallId": "W_CORR_B", "offset": 22200, "width": 1200, "doubleLeaf": true, "swingNormalSign": 1 },
+        { "wallId": "W_CORR_C", "offset": 3300, "width": 1000, "doubleLeaf": false, "swingNormalSign": -1, "hingeSide": "start" },
+        { "wallId": "W_CORR_C", "offset": 12600, "width": 1400, "doubleLeaf": true, "swingNormalSign": -1 },
+        { "wallId": "W_CORR_C", "offset": 22200, "width": 1000, "doubleLeaf": false, "swingNormalSign": -1, "hingeSide": "end" }
+      ],
+      "windows": [
+        { "wallId": "W_BOT", "offset": 3300, "width": 2100 },
+        { "wallId": "W_BOT", "offset": 9900, "width": 2100 },
+        { "wallId": "W_BOT", "offset": 22200, "width": 2400 },
+        { "wallId": "W_TOP", "offset": 3300, "width": 2100 },
+        { "wallId": "W_TOP", "offset": 9900, "width": 2400 },
+        { "wallId": "W_TOP", "offset": 16500, "width": 2400 },
+        { "wallId": "W_TOP", "offset": 22200, "width": 2100 },
+        { "wallId": "W_LEFT", "offset": 3600, "width": 1800 },
+        { "wallId": "W_LEFT", "offset": 14100, "width": 2100 },
+        { "wallId": "W_RIGHT", "offset": 14100, "width": 2100 }
+      ]
+    },
+    {
+      "type": "arch_staircase",
+      "origin": [28600, 12300],
+      "width": 5100,
+      "length": 6200,
+      "steps": 10
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [11800, 15800],
+      "name": "气相色谱分析室",
+      "area": "S = 47.5 m²",
+      "elevation": "±0.000"
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [18400, 15800],
+      "name": "精密天平与光谱室",
+      "area": "S = 47.5 m²",
+      "elevation": "±0.000"
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [24400, 16500],
+      "name": "门厅及疏散过厅",
+      "area": "S = 38.9 m²",
+      "elevation": "-0.020"
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [18400, 20500],
+      "name": "公共实验内走道",
+      "area": "净宽 3000"
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [11800, 26400],
+      "name": "样品前处理室",
+      "area": "S = 51.5 m²",
+      "elevation": "±0.000"
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [18400, 26400],
+      "name": "联合化学反应实验大厅",
+      "area": "S = 93.6 m²",
+      "elevation": "±0.000"
+    },
+    {
+      "type": "arch_room_tag",
+      "center": [30700, 26400],
+      "name": "数据处理与学术研讨室",
+      "area": "S = 56.2 m²",
+      "elevation": "±0.000"
+    }
+  ]
+}

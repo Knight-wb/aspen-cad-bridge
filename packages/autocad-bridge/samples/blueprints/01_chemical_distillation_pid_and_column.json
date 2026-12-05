@@ -1,0 +1,316 @@
+{
+  "sheet": {
+    "format": "A2",
+    "orientation": "landscape",
+    "scale": 1.0,
+    "domainStyle": "chemical",
+    "clearModelSpace": true,
+    "autoAuditAndFix": true,
+    "notesOrigin": [406, 152]
+  },
+  "titleBlock": {
+    "organization": "化学工程与工艺装备设计室",
+    "projectName": "年产3万吨乙醇精制工段",
+    "drawingTitle": "乙醇-水连续筛板精馏工段PID及塔设备图",
+    "subTitle": "带控制点工艺流程与T-101主体结构",
+    "drawingNumber": "HG-2026-PID-01",
+    "material": "S30408 / Q235B",
+    "scaleText": "1:20",
+    "weight": "4680 kg",
+    "stageMark": "S",
+    "sheetInfo": "共 1 张 第 1 张",
+    "dateText": "2026.11"
+  },
+  "bom": [
+    { "index": "1", "code": "T-101-01", "name": "圆锥形裙座组件", "quantity": "1", "material": "Q235B", "remark": "H=760" },
+    { "index": "2", "code": "GB/T25198", "name": "标准椭圆形封头 EHA1200x8", "quantity": "2", "material": "S30408", "remark": "上下封头" },
+    { "index": "3", "code": "T-101-02", "name": "精馏塔筒体", "quantity": "1", "material": "S30408", "remark": "DN1200x8" },
+    { "index": "4", "code": "T-101-03", "name": "单溢流筛板塔盘组件", "quantity": "14", "material": "S30408", "remark": "孔径Φ5" },
+    { "index": "5", "code": "E-101", "name": "卧式列管全凝器", "quantity": "1", "material": "S30408", "remark": "F=45m²" },
+    { "index": "6", "code": "E-102", "name": "热虹吸立式再沸器", "quantity": "1", "material": "S30408", "remark": "F=32m²" }
+  ],
+  "nozzleSchedule": [
+    { "symbol": "N1", "dn": "DN125", "pn": "PN16", "flange": "WN/RF", "service": "塔顶混合蒸汽出口" },
+    { "symbol": "N2", "dn": "DN50", "pn": "PN16", "flange": "PL/RF", "service": "塔顶回流液入口" },
+    { "symbol": "N3", "dn": "DN65", "pn": "PN16", "flange": "PL/RF", "service": "原料液中部进料口" },
+    { "symbol": "N4", "dn": "DN100", "pn": "PN16", "flange": "WN/RF", "service": "再沸器气液返塔口" },
+    { "symbol": "N5", "dn": "DN80", "pn": "PN16", "flange": "PL/RF", "service": "塔釜残液引出口" },
+    { "symbol": "M1", "dn": "DN450", "pn": "PN6", "flange": "回转盖", "service": "塔体检修快开人孔" }
+  ],
+  "technicalNotes": [
+    "设备设计、制造与验收按 GB/T 150.1~150.4 执行。",
+    "操作压力 0.12 MPa(G)，设计温度 135 ℃，NB/T 47013 II 级。",
+    "塔板水平度允差 ≤1.5 mm，水压试验压力 0.40 MPa。",
+    "粗实线为主物料线，细虚线为 DCS 集中控制电信号线。"
+  ],
+  "components": [
+    {
+      "type": "chem_distillation_column",
+      "id": "col1",
+      "baseCenter": [132, 42],
+      "diameter": 52,
+      "shellHeight": 236,
+      "skirtHeight": 38,
+      "wallThickness": 1.4,
+      "trayCount": 14,
+      "feedTrayIndex": 7,
+      "tag": "T-101",
+      "nozzles": [
+        { "symbol": "N1", "side": "top", "length": 11, "pipeDiameter": 3.6, "showBubble": true },
+        { "symbol": "N2", "side": "right", "relHeight": 0.90, "length": 11, "pipeDiameter": 2.6, "showBubble": true },
+        { "symbol": "N3", "side": "left", "relHeight": 0.52, "length": 11, "pipeDiameter": 3.0, "showBubble": true },
+        { "symbol": "M1", "side": "left", "relHeight": 0.76, "length": 8, "pipeDiameter": 5.2, "showBubble": true },
+        { "symbol": "N4", "side": "right", "relHeight": 0.12, "length": 11, "pipeDiameter": 3.4, "showBubble": true },
+        { "symbol": "N5", "side": "bottom", "length": 10, "pipeDiameter": 3.0, "showBubble": true }
+      ]
+    },
+    {
+      "type": "chem_heat_exchanger",
+      "id": "cond1",
+      "center": [296, 344],
+      "length": 54,
+      "diameter": 20,
+      "tag": "E-101 全凝器",
+      "drawTubeBundle": true
+    },
+    {
+      "type": "chem_vessel",
+      "id": "drum1",
+      "center": [306, 272],
+      "orientation": "horizontal",
+      "length": 42,
+      "diameter": 16,
+      "tag": "V-101"
+    },
+    {
+      "type": "chem_pump",
+      "id": "pump1",
+      "center": [268, 210],
+      "radius": 6.2,
+      "suctionSide": "right",
+      "tag": "P-101 回流泵"
+    },
+    {
+      "type": "chem_heat_exchanger",
+      "id": "reb1",
+      "center": [258, 78],
+      "length": 44,
+      "diameter": 17,
+      "tag": "E-102 再沸器",
+      "drawTubeBundle": true
+    },
+    {
+      "type": "chem_valve",
+      "id": "fv_feed",
+      "center": [66, 216],
+      "orientation": "horizontal",
+      "controlActuator": true,
+      "tag": "FV-101"
+    },
+    {
+      "type": "chem_valve",
+      "id": "lv_dist",
+      "center": [358, 210],
+      "orientation": "horizontal",
+      "controlActuator": true,
+      "tag": "LV-102"
+    },
+    {
+      "type": "chem_valve",
+      "id": "tv_steam",
+      "center": [336, 56],
+      "orientation": "horizontal",
+      "controlActuator": true,
+      "tag": "TV-103"
+    },
+    {
+      "type": "chem_instrument_bubble",
+      "id": "fic101",
+      "center": [66, 258],
+      "radius": 6.2,
+      "function": "FIC",
+      "loopNumber": "101",
+      "panelMounted": true
+    },
+    {
+      "type": "chem_instrument_bubble",
+      "id": "pic102",
+      "center": [228, 396],
+      "radius": 6.2,
+      "function": "PIC",
+      "loopNumber": "102",
+      "panelMounted": true
+    },
+    {
+      "type": "chem_instrument_bubble",
+      "id": "lic103",
+      "center": [372, 272],
+      "radius": 6.2,
+      "function": "LIC",
+      "loopNumber": "103",
+      "panelMounted": true
+    },
+    {
+      "type": "chem_instrument_bubble",
+      "id": "tic104",
+      "center": [336, 134],
+      "radius": 6.2,
+      "function": "TIC",
+      "loopNumber": "104",
+      "panelMounted": true
+    }
+  ],
+  "routes": [
+    {
+      "fromAnchor": "col1.N1",
+      "toAnchor": "cond1.shell_in",
+      "waypoints": [[132, 376], [282.5, 376]],
+      "layer": "工艺主物料线",
+      "flowArrow": true,
+      "label": "PL-101-DN125 塔顶蒸汽"
+    },
+    {
+      "fromAnchor": "cond1.shell_out",
+      "toAnchor": "drum1.top_in",
+      "waypoints": [[309.5, 306], [296.8, 306]],
+      "layer": "工艺主物料线",
+      "flowArrow": true
+    },
+    {
+      "fromAnchor": "drum1.bottom_out",
+      "toAnchor": "pump1.suction",
+      "waypoints": [[306, 210]],
+      "layer": "工艺主物料线",
+      "flowArrow": true
+    },
+    {
+      "fromAnchor": "pump1.discharge",
+      "toAnchor": "col1.N2",
+      "waypoints": [[264, 305.8]],
+      "layer": "辅物料管线",
+      "flowArrow": true,
+      "label": "PL-102-DN50 回流液"
+    },
+    {
+      "from": [306, 210],
+      "toAnchor": "lv_dist.in",
+      "layer": "工艺主物料线",
+      "flowArrow": false
+    },
+    {
+      "fromAnchor": "lv_dist.out",
+      "to": [396, 210],
+      "layer": "工艺主物料线",
+      "flowArrow": true,
+      "label": "馏出液"
+    },
+    {
+      "from": [36, 216],
+      "toAnchor": "fv_feed.in",
+      "layer": "工艺主物料线",
+      "flowArrow": true,
+      "label": "原料液"
+    },
+    {
+      "fromAnchor": "fv_feed.out",
+      "toAnchor": "col1.N3",
+      "layer": "工艺主物料线",
+      "flowArrow": true
+    },
+    {
+      "fromAnchor": "col1.N5",
+      "to": [244.5, 65],
+      "waypoints": [[132, 24], [244.5, 24]],
+      "layer": "工艺主物料线",
+      "flowArrow": true,
+      "label": "PL-105-DN80 釜液循环"
+    },
+    {
+      "fromAnchor": "reb1.shell_in",
+      "toAnchor": "col1.N4",
+      "waypoints": [[244.5, 121.7]],
+      "layer": "工艺主物料线",
+      "flowArrow": true,
+      "label": "再沸返塔气液"
+    },
+    {
+      "from": [384, 56],
+      "toAnchor": "tv_steam.out",
+      "layer": "辅物料管线",
+      "flowArrow": false,
+      "label": "加热蒸汽"
+    },
+    {
+      "fromAnchor": "tv_steam.in",
+      "toAnchor": "reb1.tube_in",
+      "waypoints": [[292, 56], [292, 66]],
+      "layer": "辅物料管线",
+      "flowArrow": true
+    },
+    {
+      "fromAnchor": "fic101.bottom",
+      "toAnchor": "fv_feed.actuator",
+      "layer": "仪表控制线",
+      "flowArrow": false
+    },
+    {
+      "from": [196, 376],
+      "toAnchor": "pic102.left",
+      "waypoints": [[196, 396]],
+      "layer": "仪表控制线",
+      "flowArrow": false
+    },
+    {
+      "fromAnchor": "drum1.right_level",
+      "toAnchor": "lic103.left",
+      "layer": "仪表控制线",
+      "flowArrow": false
+    },
+    {
+      "fromAnchor": "lic103.bottom",
+      "toAnchor": "lv_dist.actuator",
+      "waypoints": [[372, 232], [358, 232]],
+      "layer": "仪表控制线",
+      "flowArrow": false
+    },
+    {
+      "from": [159.4, 134],
+      "toAnchor": "tic104.left",
+      "layer": "仪表控制线",
+      "flowArrow": false
+    },
+    {
+      "fromAnchor": "tic104.bottom",
+      "toAnchor": "tv_steam.actuator",
+      "layer": "仪表控制线",
+      "flowArrow": false
+    }
+  ],
+  "annotations": [
+    {
+      "type": "linear_dim",
+      "p1Anchor": "col1.shell_bot_left",
+      "p2Anchor": "col1.shell_top_left",
+      "direction": "vertical",
+      "offset": -24,
+      "text": "9600"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "col1.base_left",
+      "p2Anchor": "col1.top",
+      "direction": "vertical",
+      "offset": -38,
+      "text": "11850"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "col1.shell_top_left",
+      "p2Anchor": "col1.shell_top_right",
+      "direction": "horizontal",
+      "offset": 28,
+      "prefix": "Φ",
+      "text": "Φ1200x8"
+    }
+  ]
+}

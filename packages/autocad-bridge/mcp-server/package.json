@@ -1,0 +1,13 @@
+{
+  "name": "cadpilot-mcp-server",
+  "version": "2.1.0",
+  "description": "Model Context Protocol server and multi-channel execution driver for AutoCAD engineering automation",
+  "main": "index.js",
+  "bin": {
+    "cadpilot-mcp": "./index.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "private": true
+}

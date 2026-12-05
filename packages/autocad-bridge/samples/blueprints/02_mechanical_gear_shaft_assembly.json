@@ -1,0 +1,223 @@
+{
+  "sheet": {
+    "format": "A3",
+    "orientation": "landscape",
+    "scale": 1.0,
+    "domainStyle": "mechanical",
+    "clearModelSpace": true,
+    "autoAuditAndFix": true
+  },
+  "titleBlock": {
+    "organization": "精密机械传动与装备研究所",
+    "projectName": "二级减速器动力总成",
+    "drawingTitle": "渐开线直齿圆柱齿轮与传动阶梯轴工作图",
+    "subTitle": "主传动轴组件及标准齿廓全剖视图",
+    "drawingNumber": "JX-2026-GS-02",
+    "material": "40Cr / 45钢",
+    "scaleText": "1:1",
+    "weight": "6.42 kg",
+    "stageMark": "S",
+    "sheetInfo": "共 1 张 第 1 张",
+    "dateText": "2026.11"
+  },
+  "bom": [
+    { "index": "1", "code": "JX-02-01", "name": "四段精密输出阶梯轴", "quantity": "1", "material": "40Cr", "remark": "调质260HBW" },
+    { "index": "2", "code": "JX-02-02", "name": "标准渐开线圆柱齿轮(m=2.25,z=24)", "quantity": "1", "material": "20CrMnTi", "remark": "渗碳淬火" },
+    { "index": "3", "code": "GB/T1096", "name": "普通A型平键 8x28", "quantity": "1", "material": "45钢", "remark": "标准件" },
+    { "index": "4", "code": "JX-02-03", "name": "轴承端盖联接法兰", "quantity": "1", "material": "HT250", "remark": "铸件时效" }
+  ],
+  "technicalNotes": [
+    "齿轮精度等级 7-FL GB/T 10095.1，齿面高频渗碳淬火 HRC 56~60。",
+    "阶梯轴调质处理 240~280 HBW，配合轴颈表面圆跳动不大于 0.015 mm。",
+    "未注线性尺寸公差按 GB/T 1804-m 级执行，未注倒角均为 C1.5。"
+  ],
+  "components": [
+    {
+      "type": "mech_stepped_shaft",
+      "id": "shaft1",
+      "origin": [54, 218],
+      "segments": [
+        { "length": 28, "diameter": 22, "chamferLeft": 1.5, "chamferRight": 0 },
+        {
+          "length": 44,
+          "diameter": 30,
+          "chamferLeft": 1.0,
+          "chamferRight": 0,
+          "keyway": {
+            "width": 8,
+            "length": 28,
+            "depth": 4.0,
+            "drawSection": true,
+            "sectionLabel": "A",
+            "sectionCenterY": 140
+          }
+        },
+        { "length": 20, "diameter": 40, "chamferLeft": 1.0, "chamferRight": 1.0 },
+        { "length": 36, "diameter": 26, "chamferLeft": 0, "chamferRight": 1.5 }
+      ]
+    },
+    {
+      "type": "mech_spur_gear",
+      "id": "gear1",
+      "center": [350, 214],
+      "module": 2.25,
+      "teeth": 24,
+      "boreDiameter": 24,
+      "hubDiameter": 36,
+      "faceWidth": 24,
+      "hubWidth": 32,
+      "drawEndView": true,
+      "drawAxialSection": true,
+      "sectionCenterX": 268
+    },
+    {
+      "type": "mech_flange",
+      "id": "flg1",
+      "center": [82, 62],
+      "outerDiameter": 68,
+      "sealingFaceDiameter": 56,
+      "boltCircleDiameter": 50,
+      "boltCount": 6,
+      "boltHoleDiameter": 7.5,
+      "innerDiameter": 26
+    },
+    {
+      "type": "math_curve",
+      "curveType": "tpms_gyroid_section",
+      "origin": [148, 36],
+      "size": 50,
+      "periods": 2.0,
+      "zSlice": 0.22,
+      "resolution": 80,
+      "layer": "细实线"
+    }
+  ],
+  "entities": [
+    {
+      "type": "text",
+      "position": [82, 18],
+      "text": "端盖法兰孔阵视图",
+      "height": 3.2,
+      "align": "center",
+      "layer": "文字说明"
+    },
+    {
+      "type": "text",
+      "position": [173, 27],
+      "text": "Gyroid 极小曲面阻尼芯截面",
+      "height": 3.0,
+      "align": "center",
+      "layer": "文字说明"
+    }
+  ],
+  "annotations": [
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.seg0_start",
+      "p2Anchor": "shaft1.seg0_end",
+      "direction": "horizontal",
+      "offset": -26
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.seg1_start",
+      "p2Anchor": "shaft1.seg1_end",
+      "direction": "horizontal",
+      "offset": -26
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.seg2_start",
+      "p2Anchor": "shaft1.seg2_end",
+      "direction": "horizontal",
+      "offset": -26
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.seg3_start",
+      "p2Anchor": "shaft1.seg3_end",
+      "direction": "horizontal",
+      "offset": -26
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.left",
+      "p2Anchor": "shaft1.right",
+      "direction": "horizontal",
+      "offset": -36,
+      "text": "128"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.seg0_bot_left",
+      "p2Anchor": "shaft1.seg0_top_left",
+      "direction": "vertical",
+      "offset": -14,
+      "text": "Φ22h6"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "shaft1.seg3_bot_right",
+      "p2Anchor": "shaft1.seg3_top_right",
+      "direction": "vertical",
+      "offset": 14,
+      "text": "Φ26k6"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "gear1.sec_top_add_left",
+      "p2Anchor": "gear1.sec_top_add_right",
+      "direction": "horizontal",
+      "offset": 11,
+      "text": "24"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "gear1.sec_hub_left",
+      "p2Anchor": "gear1.sec_hub_right",
+      "direction": "horizontal",
+      "offset": -38,
+      "text": "32"
+    },
+    {
+      "type": "linear_dim",
+      "p1Anchor": "gear1.sec_bot_add_left",
+      "p2Anchor": "gear1.sec_top_add_left",
+      "direction": "vertical",
+      "offset": -20,
+      "text": "Φ58.5"
+    },
+    {
+      "type": "diameter_dim",
+      "centerAnchor": "flg1.center",
+      "diameter": 68,
+      "angle": 38,
+      "leaderLength": 8,
+      "text": "Φ68"
+    },
+    {
+      "type": "roughness",
+      "position": [86, 233],
+      "value": "Ra 1.6",
+      "rotation": 0
+    },
+    {
+      "type": "roughness",
+      "position": [164, 231],
+      "value": "Ra 1.6",
+      "rotation": 0
+    },
+    {
+      "type": "gdt_frame",
+      "target": [68, 229],
+      "frameOrigin": [58, 256],
+      "symbol": "◎",
+      "tolerance": "Φ0.015",
+      "datum": "A",
+      "datumTarget": {
+        "position": [164, 231],
+        "label": "A"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+  SchemaVersion="1.0"
+  AutodeskProduct="AutoCAD"
+  ProductType="Application"
+  Name="CADPilot Studio"
+  AppVersion="2.0.0"
+  Description="Parametric GB/T Engineering Drafting Workbench and Local IPC Bridge for AutoCAD"
+  Author="Engineering Automation Lab"
+  ProductCode="{7B4E9A12-3C85-4D21-9E46-1A8F5C20D100}"
+  UpgradeCode="{7B4E9A12-3C85-4D21-9E46-1A8F5C20D199}">
+
+  <CompanyDetails Name="Engineering Automation Lab" />
+
+  <Components Description="Core Console and GUI Universal Kernel">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R19.0" SeriesMax="R25.9" />
+    <ComponentEntry
+      AppName="CadPilotCore"
+      Version="2.0.0"
+      ModuleName="./Contents/Win64/CadPilot.Core.dll"
+      AppDescription="Parametric Drafting and Geometry Audit Kernel"
+      LoadOnAutoCADStartup="True">
+      <Commands GroupName="CADPILOT_CORE">
+        <Command Local="CP_JOB" Global="CP_JOB" />
+        <Command Local="CP_EXEC" Global="CP_EXEC" />
+        <Command Local="CP_SURGICAL" Global="CP_SURGICAL" />
+        <Command Local="CP_SCENE" Global="CP_SCENE" />
+        <Command Local="CP_AUDIT" Global="CP_AUDIT" />
+        <Command Local="CP_CLEAN" Global="CP_CLEAN" />
+        <Command Local="CP_IMPORT_BLOCKS" Global="CP_IMPORT_BLOCKS" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+
+  <Components Description="GUI Workbench Commands">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R19.0" SeriesMax="R25.9" />
+    <ComponentEntry
+      AppName="CadPilotUI"
+      Version="2.0.0"
+      ModuleName="./Contents/Win64/CadPilot.UI.dll"
+      AppDescription="In-Process Dockable Workbench and Loopback IPC Server"
+      LoadOnAutoCADStartup="False"
+      LoadOnCommandInvocation="True">
+      <Commands GroupName="CADPILOT_UI">
+        <Command Local="CPSTUDIO" Global="CPSTUDIO" />
+        <Command Local="CPAUDIT" Global="CPAUDIT" />
+        <Command Local="CPCLEAN" Global="CPCLEAN" />
+        <Command Local="CPBRIDGE" Global="CPBRIDGE" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>
